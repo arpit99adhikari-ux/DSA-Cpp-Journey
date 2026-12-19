@@ -31,7 +31,7 @@ Dynamic Programming| ⏳ Upcoming
 
 I solve problems regularly and add my solutions with explanations and complexity analysis.
 
-LeetCode: "My Profile" (https://leetcode.com/)
+LeetCode: "My Profile" (https://leetcode.com/u/Arpita9899/)
 
 📈 My Philosophy
 
