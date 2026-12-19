@@ -1,0 +1,33 @@
+
+
+/*
+LeetCode 1431 - Kids With the Greatest Number of Candies
+
+
+Time Complexity: O(n)
+Space Complexity: O(n) - for the answer vector.
+
+Key idea: Find the maximum first, then compare every child.
+*/
+
+class Solution {
+public:
+    vector<bool> kidsWithCandies(vector<int>& candies, int extraCandies) {
+
+        int maxcandies = candies[0];
+
+        for (int i = 1; i < candies.size(); i++) {
+            if (candies[i] > maxcandies) {
+                maxcandies = candies[i];
+            }
+        }
+
+        vector<bool> answer;
+
+        for (int i = 0; i < candies.size(); i++) {
+            answer.push_back(extraCandies + candies[i] >= maxcandies);
+        }
+
+        return answer;
+    }
+};
