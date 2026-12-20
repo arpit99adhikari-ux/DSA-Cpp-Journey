@@ -1,0 +1,24 @@
+
+/*
+LeetCode 1480 - Running Sum of 1D Array
+
+
+Time Complexity: O(n)
+Space Complexity: O(n) - for the answer vector.
+
+Key idea: Each new sum is the previous sum + current element.
+*/
+
+class Solution {
+public:
+    vector<int> runningSum(vector<int>& nums) {
+
+    vector <int> ans;
+      ans.push_back(nums[0]) ;
+      for (int i =1 ; i<nums.size(); i++)        
+ans.push_back(ans[i-1] +nums[i]);
+
+    }
+  return ans;
+  
+};
